@@ -1,0 +1,212 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body,html{
+    width: 100%;
+    height: 100%;
+    background-color:slategrey ;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+#main{
+    width: 100%;
+    height:100%;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+
+
+}
+
+.card{
+    width: 355px;
+    /* height: fit-content; */
+    background-color: white;
+    /* padding: 10px; */
+    text-align: center;
+    margin: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+
+
+}
+.card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+}
+#topline{
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+#topline button{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(49, 220, 49);
+    color: white;
+}
+#topline h3{
+    font-size: 20px;
+}
+.fname{
+    margin-top: 15px;
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.prof{
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 7px;
+    
+}
+.company{
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 7px;
+    color: rgb(76, 76, 202);
+}
+.skills{
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+
+}
+.skills h3{
+    border: 1px solid black;
+    border-radius: 50px;
+    padding:7px 9px;
+    font-size: 10px;
+    font-weight: 400;
+}
+.skills h4{
+    border: 1px solid rgb(76, 76, 202);
+    border-radius: 50px;
+    padding: 5px 10px;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(76, 76, 202);
+    color: white;
+}
+p{
+    margin-top: 15px;
+    /* height: 40px; */
+    width: 80%;
+    
+}
+.card>button{
+    margin-top: 25px;
+    width: 100%;
+    height: 55px;
+    border: none;
+    font-size: 15px;
+    text-transform: uppercase;
+    background-color: white;
+}
+.card>button:hover{
+    background-color: rgb(76, 76, 202);
+    color: white;
+}
+
+
+
+#full{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    position: absolute;
+    padding: 20px 30px;
+    display: none;
+}
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+.center{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: calc(100% - 70px);
+    padding: 100px 0px;
+
+}
+#right img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+}
+#left-nav{
+    display: flex;
+    justify-content: space-between;
+}
+.fname2{
+    font-size: 50px;
+    font-weight: 600;
+}
+#left h4{
+    font-size: 15px;
+    margin-top: 10px;
+
+}
+#left{
+    /* background-color: aqua; */
+    width: 70%;
+}
+#left p{
+    width: 60%;
+    margin-bottom: 20px;
+}
+#left button{
+    padding: 5px 10px;
+    background-color: rgb(8, 199, 8);
+    border-radius: 50px;
+    border: none;
+    color: white;
+    font-size: 15px;
+}
+#nav button{
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 7px 8px;
+    font-size: 20px;
+    border-radius: 50%;
+}
+#leftarrow{
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(80, 80, 219);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    position: absolute;
+    bottom: 5%;
+    left: 45%;
+
+}
+#rightarrow{
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(80, 80, 219);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    position: absolute;
+    bottom: 5%;
+    right: 45%;
+
+}
